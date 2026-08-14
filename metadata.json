@@ -1,0 +1,6 @@
+{
+  "name": "MediVault",
+  "description": "AI-powered personal medical records vault, clinical timeline, medication tracker, and consultation prep portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
